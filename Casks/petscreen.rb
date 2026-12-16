@@ -1,6 +1,6 @@
 cask "petscreen" do
-  version "1.1"
-  sha256 "a5752c5e2d0d6f81fe99f0839a7878b7409fef2b61d7f5272fc55a5be941a020"
+  version "1.2"
+  sha256 "52dfc3403c80f87f471c5dcface9c671c22d59c8a5fabdf8593cea49705847d1"
 
   url "https://github.com/PeterYaz/homebrew-tap/releases/download/petscreen-v#{version}/PetScreen.dmg"
   name "PetScreen"
